@@ -1,0 +1,70 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width,intial-scale=1.0">
+        <title>
+            reposive web design with css grid
+        </title>
+        <style>
+            body{
+                font-family: Arial,sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color: #fafafa;
+            }
+            header{
+                background-color: #4CAF50;
+                color: white;
+                text-align: center;
+                padding: 1em;
+            }
+            .container{
+                display: grid;
+                grid-template-columns: repeat(3,1fr);
+                gap: 20px;
+                max-width: 1200px;
+                margin: 20px auto;
+                padding: 10px;
+            }
+            .box{
+                background-color: #2196f3;
+                color: white;
+                text-align: center;
+                padding: 20px;
+                border-radius: 8px;
+            }
+            /* style for tablets (width up to 768px) */
+            @media (max-width:768px){
+                .box{
+                    flex-basis: 45%;
+                    /* style for mobile device(width up to 480px) */
+                    @media (max-width:480px){
+                        .box{
+                            flex-basis: 100%;
+                        }
+                    }
+                
+
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>
+                responsive grid layout
+            </h1>
+        </header>
+        <div class="container">
+            <div class="box">box 1</div>
+            <div class="box">box 2</div>
+            <div class="box">box 3</div>
+            <div class="box">box 4</div>
+            <div class="box">box 5</div>
+            <div class="box">box 6</div>
+            
+        </div>
+    </body>
+
+    
+</html>
